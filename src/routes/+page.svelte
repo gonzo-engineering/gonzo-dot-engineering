@@ -1,5 +1,5 @@
 <script>
-	import schema from '$lib/data/schema-org.json';
+	import schema from '#lib/data/schema-org.json';
 </script>
 
 <svelte:head>
@@ -19,8 +19,7 @@
 	<p>Ventures so far:</p>
 	<ul>
 		<li>
-			<a href="https://teeline.online">teeline.online</a> - an interactive learning site for Teeline
-			shorthand
+			<a href="https://teeline.online">teeline.online</a> - an interactive learning site for Teeline shorthand
 		</li>
 		<li>
 			<a href="https://soli.network">Soli</a> - music streaming with direct, transparent remuneration

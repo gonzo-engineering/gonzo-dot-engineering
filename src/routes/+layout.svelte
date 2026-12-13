@@ -1,7 +1,7 @@
 <script>
-	import '$lib/styles/reset.css';
-	import '$lib/styles/global.css';
-	import Screen from '$lib/components/Screen.svelte';
+	import '#lib/styles/reset.css';
+	import '#lib/styles/global.css';
+	import Screen from '#lib/components/Screen.svelte';
 </script>
 
 <svelte:head>
